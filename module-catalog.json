@@ -3337,6 +3337,18 @@
       "default_branch": "master",
       "asset_name": "jx-move-module.tar.gz",
       "min_host_version": "1.0.0"
+    },
+    {
+      "id": "eight-tracks",
+      "name": "8 Tracks",
+      "description": "Increases the number of native tracks from 4 to 8. Sets are created with 8 instruments. In Session view, - shows tracks 5-8 and + shows 1-4. Works on Move 2.1.6 with Schwung 1.12.0. To use it, choose Move 8 tracks in the start-up menu.",
+      "author": "Giacomo-De-Luca",
+      "component_type": "tool",
+      "subcategory": "sequencer",
+      "github_repo": "Giacomo-De-Luca/move-eight-tracks",
+      "default_branch": "main",
+      "asset_name": "eight-tracks-module.tar.gz",
+      "min_host_version": "1.12.0"
     }
   ]
 }
